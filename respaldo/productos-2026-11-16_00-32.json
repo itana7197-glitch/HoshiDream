@@ -1,0 +1,222 @@
+[
+    {
+        "name": "Figura Ai Ohto",
+        "category": "Figuras",
+        "description": "TAiTO Coreful Wonder Egg Priority Ai Ohto",
+        "price": "523.50",
+        "stock": 15,
+        "active": 1,
+        "special_offer": 0,
+        "emoji": "🎁",
+        "image": "daba2e06393b02d4.webp"
+    },
+    {
+        "name": "Figura Zero Two Pop Up Parade",
+        "category": "Figuras",
+        "description": "Pop Up Parade Darling In The Franxx Zero Two L Preordr, 20cm",
+        "price": "3300.30",
+        "stock": 6,
+        "active": 1,
+        "special_offer": 0,
+        "emoji": "💗",
+        "image": null
+    },
+    {
+        "name": "Figura Luffy Gear 5",
+        "category": "Figuras",
+        "description": "Estatua de 16 cm con efectos de nube.",
+        "price": "799.65",
+        "stock": 14,
+        "active": 1,
+        "special_offer": 1,
+        "emoji": "👒",
+        "image": null
+    },
+    {
+        "name": "Figura Naruto meditando",
+        "category": "Figuras",
+        "description": "Figura De Anime De Meditación Naruto Uzumaki, 16 Cm",
+        "price": "624.85",
+        "stock": 24,
+        "active": 1,
+        "special_offer": 0,
+        "emoji": "🍥",
+        "image": null
+    },
+    {
+        "name": "Figura Nezuko Kamado",
+        "category": "Figuras",
+        "description": "Figura de colección de 13 cm con base.",
+        "price": "1949.53",
+        "stock": 20,
+        "active": 1,
+        "special_offer": 1,
+        "emoji": "🎁",
+        "image": null
+    },
+    {
+        "name": "Figura Satoru Gojo",
+        "category": "Figuras",
+        "description": "Figura de 16.51 cm con manos intercambiables.",
+        "price": "542.04",
+        "stock": 34,
+        "active": 1,
+        "special_offer": 0,
+        "emoji": "😎",
+        "image": null
+    },
+    {
+        "name": "Manga Los Diarios De La Boticaria N.6",
+        "category": "Manga",
+        "description": "Panini Manga - Los Diarios De La Boticaria N.6",
+        "price": "206.65",
+        "stock": 25,
+        "active": 1,
+        "special_offer": 0,
+        "emoji": "📗",
+        "image": null
+    },
+    {
+        "name": "Manga Chainsaw Man Vol. 1",
+        "category": "Manga",
+        "description": "Edición en español, tomo 1.",
+        "price": "189.00",
+        "stock": 18,
+        "active": 1,
+        "special_offer": 1,
+        "emoji": "📙",
+        "image": null
+    },
+    {
+        "name": "Manga Death Note",
+        "category": "Manga",
+        "description": "Death Note, De Takeshi Obata. Serie Death Note, Vol. 1. Editorial Panini, Tapa Blanda, Edición Black Edition En Español, 2022",
+        "price": "263.46",
+        "stock": 25,
+        "active": 1,
+        "special_offer": 0,
+        "emoji": "📘",
+        "image": null
+    },
+    {
+        "name": "Manga My Hero Academia Team Up Mission N.3",
+        "category": "Manga",
+        "description": "Editorial Panini My Hero Academia Team Up Mission N.3",
+        "price": "143.19",
+        "stock": 20,
+        "active": 1,
+        "special_offer": 1,
+        "emoji": "📕",
+        "image": null
+    },
+    {
+        "name": "Manga Spy X Family 2",
+        "category": "Manga",
+        "description": "Spy X Family 2 Tatsuya Endo (español)",
+        "price": "759.16",
+        "stock": 30,
+        "active": 1,
+        "special_offer": 0,
+        "emoji": "📓",
+        "image": null
+    },
+    {
+        "name": "Manga Tomo-chan is a Girl! Vol. 1",
+        "category": "Manga",
+        "description": "Edición en español, tomo 1.",
+        "price": "207.00",
+        "stock": 16,
+        "active": 1,
+        "special_offer": 0,
+        "emoji": "🎁",
+        "image": null
+    },
+    {
+        "name": "Camisa Mieruko Miko",
+        "category": "Ropa",
+        "description": "Camisa Anime De Algodón Mieruko Miko Kyoko, Ropa De Verano",
+        "price": "212.95",
+        "stock": 26,
+        "active": 1,
+        "special_offer": 0,
+        "emoji": "👕",
+        "image": null
+    },
+    {
+        "name": "Hoodie One Piece",
+        "category": "Ropa",
+        "description": "Sudadera Hoodie C\/ Cierre One Piece Monkey D Luffy",
+        "price": "521.10",
+        "stock": 16,
+        "active": 1,
+        "special_offer": 1,
+        "emoji": "🧥",
+        "image": null
+    },
+    {
+        "name": "Playera Akatsuki",
+        "category": "Ropa",
+        "description": "Playera Akatsuki 2 Naruto Shippuden Pain Itachi Sasori",
+        "price": "343.23",
+        "stock": 15,
+        "active": 1,
+        "special_offer": 1,
+        "emoji": "👕",
+        "image": null
+    },
+    {
+        "name": "Playera Gojo Satoru",
+        "category": "Ropa",
+        "description": "Playera Jujutsu Kaisen Gojo Anime Manga Otaku Unisex",
+        "price": "249.65",
+        "stock": 20,
+        "active": 1,
+        "special_offer": 0,
+        "emoji": "👚",
+        "image": null
+    },
+    {
+        "name": "Sudadera Totoro",
+        "category": "Ropa",
+        "description": "My Neighbor Totoro Cosplay Lujoso Y Cómodo Sudadera L Y",
+        "price": "498.57",
+        "stock": 8,
+        "active": 1,
+        "special_offer": 0,
+        "emoji": "🧥",
+        "image": null
+    },
+    {
+        "name": "Sudaderas Hunter X Hunter Shizuku Y",
+        "category": "Ropa",
+        "description": "Sudaderas Con Cremallera Anime Hunter X Hunter Shizuku Y",
+        "price": "345.96",
+        "stock": 22,
+        "active": 1,
+        "special_offer": 1,
+        "emoji": "🧥",
+        "image": null
+    },
+    {
+        "name": "Pines Metalicos Avatar",
+        "category": "Accesorios",
+        "description": "Pines Metalicos Aang Avatar The Last Airbender Set 7 Piezas",
+        "price": "149.24",
+        "stock": 24,
+        "active": 1,
+        "special_offer": 1,
+        "emoji": "📌",
+        "image": "c4c980505913c445.webp"
+    },
+    {
+        "name": "Póster Studio Ghibli",
+        "category": "Accesorios",
+        "description": "Póster 40x60 cm, papel mate.",
+        "price": "183.64",
+        "stock": 30,
+        "active": 1,
+        "special_offer": 0,
+        "emoji": "🖼️",
+        "image": "59a70e9ebeff93e5.jpg"
+    }
+]

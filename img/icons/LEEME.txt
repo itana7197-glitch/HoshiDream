@@ -1,0 +1,18 @@
+Pon aqui tus imagenes (PNG, WEBP, JPG, SVG o GIF) con ESTOS nombres exactos.
+Si el archivo existe se muestra la imagen; si no, se muestra el emoji.
+Recomendado: cuadradas, ~128x128 px, PNG con fondo transparente. Sin acentos ni espacios.
+
+CATEGORIAS
+  figuras.png        manga.png        ropa.png        accesorios.png        ofertas.png
+
+MENU Y BOTONES
+  menu.png (boton del menu en celular)   carrito.png   buscar.png   ubicacion.png   whatsapp.png
+
+FRANJA DE BENEFICIOS (inicio) Y BARRA SUPERIOR
+  envios.png   pago.png   regalo.png   tienda.png   pago-tarjeta.png   estrella.png
+
+CONTACTO Y PIE DE PAGINA
+  telefono.png   correo.png   horario.png   pago-transferencia.png   pago-efectivo.png
+
+PRODUCTO / ADMIN
+  disponible.png   agotado.png   admin.png

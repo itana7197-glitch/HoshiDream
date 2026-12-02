@@ -1,0 +1,4 @@
+# Aquí solo se guardan fotos: se bloquea cualquier archivo ejecutable.
+<FilesMatch "\.(php|phtml|php[0-9]|phar)$">
+    Require all denied
+</FilesMatch>

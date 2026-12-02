@@ -1,0 +1,663 @@
+[
+ {
+  "file": "termo-gojo-satoru.jpg",
+  "all": [
+   "termo",
+   "gojo"
+  ],
+  "none": []
+ },
+ {
+  "file": "llavero-pokebola.jpg",
+  "all": [
+   "llavero",
+   "pokebola"
+  ],
+  "none": []
+ },
+ {
+  "file": "peluche-pikachu.jpg",
+  "all": [
+   "peluche",
+   "pikachu"
+  ],
+  "none": []
+ },
+ {
+  "file": "poster-demon-slayer.jpg",
+  "all": [
+   "poster",
+   "demon",
+   "slayer"
+  ],
+  "none": []
+ },
+ {
+  "file": "poster-attack-on-titan.jpg",
+  "all": [
+   "poster",
+   "titan"
+  ],
+  "none": []
+ },
+ {
+  "file": "manga-sousou-no-frieren-vol-1.jpg",
+  "all": [
+   "frieren"
+  ],
+  "none": [
+   "figura",
+   "playera",
+   "sudadera",
+   "hoodie",
+   "taza",
+   "llavero",
+   "poster",
+   "peluche",
+   "funko"
+  ]
+ },
+ {
+  "file": "hoodie-dragon-ball-capsule-corp.jpg",
+  "all": [
+   "capsule",
+   "hoodie"
+  ],
+  "none": []
+ },
+ {
+  "file": "hoodie-dragon-ball-capsule-corp.jpg",
+  "all": [
+   "capsule",
+   "sudadera"
+  ],
+  "none": []
+ },
+ {
+  "file": "playera-capsule-corp.jpg",
+  "all": [
+   "capsule"
+  ],
+  "none": [
+   "hoodie",
+   "sudadera",
+   "figura",
+   "manga",
+   "taza",
+   "llavero",
+   "poster",
+   "peluche",
+   "funko",
+   "mochila",
+   "gorra",
+   "pines",
+   "cuaderno",
+   "estatua",
+   "mousepad",
+   "cartera"
+  ]
+ },
+ {
+  "file": "hoodie-attack-on-titan-legion.jpg",
+  "all": [
+   "titan",
+   "hoodie"
+  ],
+  "none": [
+   "figura",
+   "manga",
+   "taza",
+   "llavero",
+   "poster",
+   "peluche",
+   "funko",
+   "mochila",
+   "gorra",
+   "pines",
+   "cuaderno",
+   "estatua",
+   "mousepad",
+   "cartera"
+  ]
+ },
+ {
+  "file": "hoodie-attack-on-titan-legion.jpg",
+  "all": [
+   "titan",
+   "sudadera"
+  ],
+  "none": [
+   "figura",
+   "manga",
+   "taza",
+   "llavero",
+   "poster",
+   "peluche",
+   "funko",
+   "mochila",
+   "gorra",
+   "pines",
+   "cuaderno",
+   "estatua",
+   "mousepad",
+   "cartera"
+  ]
+ },
+ {
+  "file": "sudadera-ua-todoroki.jpg",
+  "all": [
+   "hero",
+   "academia",
+   "sudadera"
+  ],
+  "none": [
+   "figura",
+   "manga",
+   "taza",
+   "llavero",
+   "poster",
+   "peluche",
+   "funko",
+   "mochila",
+   "gorra",
+   "pines",
+   "cuaderno",
+   "estatua",
+   "mousepad",
+   "cartera"
+  ]
+ },
+ {
+  "file": "sudadera-ua-todoroki.jpg",
+  "all": [
+   "hero",
+   "academia",
+   "hoodie"
+  ],
+  "none": [
+   "figura",
+   "manga",
+   "taza",
+   "llavero",
+   "poster",
+   "peluche",
+   "funko",
+   "mochila",
+   "gorra",
+   "pines",
+   "cuaderno",
+   "estatua",
+   "mousepad",
+   "cartera"
+  ]
+ },
+ {
+  "file": "sudadera-ua-todoroki.jpg",
+  "all": [
+   "u",
+   "a",
+   "sudadera"
+  ],
+  "none": [
+   "figura",
+   "manga",
+   "taza",
+   "llavero",
+   "poster",
+   "peluche",
+   "funko",
+   "mochila",
+   "gorra",
+   "pines",
+   "cuaderno",
+   "estatua",
+   "mousepad",
+   "cartera"
+  ]
+ },
+ {
+  "file": "camisa-sailor-moon.jpg",
+  "all": [
+   "sailor",
+   "moon"
+  ],
+  "none": [
+   "calcetas",
+   "calcetin",
+   "calcetines",
+   "socks"
+  ]
+ },
+ {
+  "file": "calcetas-sailor-moon-kawaii.jpg",
+  "all": [
+   "sailor",
+   "moon",
+   "calcetas"
+  ],
+  "none": []
+ },
+ {
+  "file": "calcetas-sailor-moon-kawaii.jpg",
+  "all": [
+   "calcetas",
+   "kawaii"
+  ],
+  "none": []
+ },
+ {
+  "file": "hoodie-pokemon-pokebola.jpg",
+  "all": [
+   "pokemon",
+   "pokebola"
+  ],
+  "none": [
+   "gorra",
+   "mochila",
+   "llavero",
+   "taza",
+   "pines"
+  ]
+ },
+ {
+  "file": "hoodie-pokemon-pokebola.jpg",
+  "all": [
+   "hoodie",
+   "pokemon"
+  ],
+  "none": [
+   "pijama",
+   "calcetas",
+   "gengar",
+   "pikachu"
+  ]
+ },
+ {
+  "file": "playera-death-note.jpg",
+  "all": [
+   "death",
+   "note"
+  ],
+  "none": [
+   "manga",
+   "cuaderno"
+  ]
+ },
+ {
+  "file": "playera-gon-freecss.jpg",
+  "all": [
+   "gon"
+  ],
+  "none": [
+   "figura",
+   "manga"
+  ]
+ },
+ {
+  "file": "playera-kiki.jpg",
+  "all": [
+   "kiki"
+  ],
+  "none": [
+   "figura",
+   "manga"
+  ]
+ },
+ {
+  "file": "chamarra-bomber-akatsuki.jpg",
+  "all": [
+   "akatsuki",
+   "bomber"
+  ],
+  "none": []
+ },
+ {
+  "file": "chamarra-bomber-akatsuki.jpg",
+  "all": [
+   "akatsuki",
+   "chamarra"
+  ],
+  "none": []
+ },
+ {
+  "file": "hoodie-kaneki-tokyo-ghoul.jpg",
+  "all": [
+   "kaneki"
+  ],
+  "none": [
+   "figura",
+   "manga"
+  ]
+ },
+ {
+  "file": "pijama-gengar.jpg",
+  "all": [
+   "gengar"
+  ],
+  "none": []
+ },
+ {
+  "file": "playera-bleach-ichigo.jpg",
+  "all": [
+   "bleach"
+  ],
+  "none": [
+   "manga"
+  ]
+ },
+ {
+  "file": "playera-cowboy-bebop.jpg",
+  "all": [
+   "bebop"
+  ],
+  "none": []
+ },
+ {
+  "file": "playera-haikyu-hinata.jpg",
+  "all": [
+   "haikyu"
+  ],
+  "none": [
+   "manga"
+  ]
+ },
+ {
+  "file": "playera-pikachu.jpg",
+  "all": [
+   "playera",
+   "pikachu"
+  ],
+  "none": [
+   "pijama"
+  ]
+ },
+ {
+  "file": "sudadera-bachira-blue-lock.jpg",
+  "all": [
+   "bachira"
+  ],
+  "none": []
+ },
+ {
+  "file": "sudadera-nerv-evangelion.jpg",
+  "all": [
+   "nerv"
+  ],
+  "none": []
+ },
+ {
+  "file": "sudadera-sukuna.jpg",
+  "all": [
+   "sukuna",
+   "sudadera"
+  ],
+  "none": [
+   "figura"
+  ]
+ },
+ {
+  "file": "sudadera-ua-todoroki.jpg",
+  "all": [
+   "todoroki",
+   "sudadera"
+  ],
+  "none": [
+   "figura"
+  ]
+ },
+ {
+  "file": "sudadera-naruto-shippuden.jpg",
+  "all": [
+   "naruto",
+   "sudadera"
+  ],
+  "none": [
+   "figura",
+   "manga"
+  ]
+ },
+ {
+  "file": "hoodie-tanjiro-kamado.jpg",
+  "all": [
+   "tanjiro",
+   "hoodie"
+  ],
+  "none": [
+   "figura",
+   "haori"
+  ]
+ },
+ {
+  "file": "playera-gojo-satoru.jpg",
+  "all": [
+   "gojo"
+  ],
+  "none": [
+   "figura",
+   "manga",
+   "taza",
+   "llavero",
+   "poster",
+   "peluche",
+   "funko",
+   "mochila",
+   "gorra",
+   "pines",
+   "cuaderno",
+   "estatua",
+   "mousepad",
+   "cartera",
+   "sudadera",
+   "hoodie",
+   "pijama"
+  ]
+ },
+ {
+  "file": "playera-eren-yeager.jpg",
+  "all": [
+   "eren"
+  ],
+  "none": [
+   "figura",
+   "manga",
+   "taza",
+   "llavero",
+   "poster",
+   "peluche",
+   "funko",
+   "mochila",
+   "gorra",
+   "pines",
+   "cuaderno",
+   "estatua",
+   "mousepad",
+   "cartera",
+   "sudadera",
+   "hoodie",
+   "pijama"
+  ]
+ },
+ {
+  "file": "playera-vegeta-orgullo.jpg",
+  "all": [
+   "vegeta"
+  ],
+  "none": [
+   "figura",
+   "manga",
+   "taza",
+   "llavero",
+   "poster",
+   "peluche",
+   "funko",
+   "mochila",
+   "gorra",
+   "pines",
+   "cuaderno",
+   "estatua",
+   "mousepad",
+   "cartera",
+   "sudadera",
+   "hoodie",
+   "pijama"
+  ]
+ },
+ {
+  "file": "playera-deku-plus-ultra.jpg",
+  "all": [
+   "deku"
+  ],
+  "none": [
+   "figura",
+   "manga",
+   "taza",
+   "llavero",
+   "poster",
+   "peluche",
+   "funko",
+   "mochila",
+   "gorra",
+   "pines",
+   "cuaderno",
+   "estatua",
+   "mousepad",
+   "cartera",
+   "sudadera",
+   "hoodie",
+   "pijama"
+  ]
+ },
+ {
+  "file": "playera-pochita.jpg",
+  "all": [
+   "pochita"
+  ],
+  "none": [
+   "figura",
+   "manga",
+   "taza",
+   "llavero",
+   "poster",
+   "peluche",
+   "funko",
+   "mochila",
+   "gorra",
+   "pines",
+   "cuaderno",
+   "estatua",
+   "mousepad",
+   "cartera",
+   "sudadera",
+   "hoodie",
+   "pijama"
+  ]
+ },
+ {
+  "file": "playera-anya-forger.jpg",
+  "all": [
+   "anya"
+  ],
+  "none": [
+   "figura",
+   "manga",
+   "taza",
+   "llavero",
+   "poster",
+   "peluche",
+   "funko",
+   "mochila",
+   "gorra",
+   "pines",
+   "cuaderno",
+   "estatua",
+   "mousepad",
+   "cartera",
+   "sudadera",
+   "hoodie",
+   "pijama"
+  ]
+ },
+ {
+  "file": "playera-zoro-tres-espadas.jpg",
+  "all": [
+   "zoro"
+  ],
+  "none": [
+   "figura",
+   "manga",
+   "taza",
+   "llavero",
+   "poster",
+   "peluche",
+   "funko",
+   "mochila",
+   "gorra",
+   "pines",
+   "cuaderno",
+   "estatua",
+   "mousepad",
+   "cartera",
+   "sudadera",
+   "hoodie",
+   "pijama"
+  ]
+ },
+ {
+  "file": "playera-goku-kamehameha.jpg",
+  "all": [
+   "goku"
+  ],
+  "none": [
+   "figura",
+   "manga",
+   "taza",
+   "llavero",
+   "poster",
+   "peluche",
+   "funko",
+   "mochila",
+   "gorra",
+   "pines",
+   "cuaderno",
+   "estatua",
+   "mousepad",
+   "cartera",
+   "sudadera",
+   "hoodie",
+   "pijama"
+  ]
+ },
+ {
+  "file": "playera-levi-ackerman.jpg",
+  "all": [
+   "levi"
+  ],
+  "none": [
+   "figura",
+   "manga",
+   "taza",
+   "llavero",
+   "poster",
+   "peluche",
+   "funko",
+   "mochila",
+   "gorra",
+   "pines",
+   "cuaderno",
+   "estatua",
+   "mousepad",
+   "cartera",
+   "sudadera",
+   "hoodie",
+   "pijama"
+  ]
+ },
+ {
+  "file": "playera-naruto-hokage.jpg",
+  "all": [
+   "naruto",
+   "playera"
+  ],
+  "none": []
+ }
+]

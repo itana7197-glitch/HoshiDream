@@ -1,0 +1,25 @@
+HOSHI DREAM - PAQUETE COMPLETO
+
+1) Importacion de base de datos:
+   - Abre phpMyAdmin de InfinityFree.
+   - Selecciona la base asignada por InfinityFree (por ejemplo, if0_43590230_db_hoshi).
+   - Entra en Importar y selecciona HOSHIDREAM_COMPLETO.sql.
+   - Ejecuta la importacion.
+
+   El SQL crea las tablas si no existen, agrega productos que aun no esten
+   registrados por nombre y crea bug_reports. No elimina tablas ni usa
+   CREATE DATABASE/USE, asi que puedes seleccionar la base correcta en phpMyAdmin.
+
+2) Archivos JSON:
+   - imagenes_palabras.json contiene reglas/palabras clave para asociar busquedas
+     con nombres de archivo.
+   - imagenes_productos.json contiene el mapa de nombre de producto a archivo.
+   Estos archivos NO se importan en phpMyAdmin. Deben colocarse en la carpeta
+   que el codigo PHP de HoshiDream tenga configurada para leerlos.
+
+3) Respaldo:
+   Haz una exportacion de tu base antes de importar, por seguridad.
+
+El SQL conserva los registros de productos existentes con el mismo nombre.
+Se incluyeron 197 nombres de productos unicos de los SQL originales; las
+variantes repetidas entre archivos se consolidaron para evitar duplicados.
